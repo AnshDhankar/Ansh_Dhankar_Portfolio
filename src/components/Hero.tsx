@@ -44,7 +44,7 @@ export default function Hero({ onOpenResume }: HeroProps) {
               Hello, I am <span className="font-semibold text-white">{PERSONAL_INFO.name}</span>
             </h1>
             <h2 className="font-display font-extrabold text-4xl sm:text-5xl md:text-6xl text-white tracking-tight leading-[1.1]">
-              Aspiring <span className="text-gradient-purple">Software Developer</span> & <span className="text-gradient-cyan">AI/ML Enthusiast</span>
+              Aspiring <span className="text-gradient-purple">MERN Developer</span> & <span className="text-gradient-cyan">AI/ML Enthusiast</span>
             </h2>
           </div>
 
